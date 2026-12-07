@@ -29,3 +29,11 @@ details[open] summary::after{content:"\2212"}
 .answer{padding:0 16px 4px;color:#ddd}
 .note{color:#aaa;font-size:.9rem;margin-top:2em}
 @media (max-width:480px){header,main,footer{padding-left:16px;padding-right:16px}h1{font-size:1.85rem;hyphens:auto}}
+
+/* Testphase */
+a.badge{text-decoration:none}a.badge:hover{border-color:#888;color:#fff}
+.signup{border:1px solid #333;border-radius:16px;background:#141414;padding:8px 20px 20px;margin-top:2em}
+.signup h2{margin-top:.8em}
+.signup ol{padding-left:1.3em}.signup li{margin:.5em 0}
+.btn{display:inline-block;background:#f2f2f2;color:#0b0b0b;font-weight:700;border-radius:999px;padding:10px 20px;text-decoration:none;margin:6px 0}
+.btn:hover{background:#fff}
