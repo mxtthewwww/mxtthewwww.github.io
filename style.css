@@ -70,3 +70,20 @@ a.badge{text-decoration:none;display:inline-flex;align-items:center;gap:9px}a.ba
 .cta-end{margin:2.2em 0 1em;justify-content:center}
 .teaser .btn{margin-top:4px}
 @media (max-width:640px){.tester-hero{padding:24px 16px;border-radius:18px}.tester-hero .hero-logo{width:64px;height:64px}.cta-end .btn{width:100%}}
+
+/* Bilder */
+.phone{margin:0;padding:7px;border-radius:30px;background:#1a1a1a;border:1px solid #343434;box-shadow:0 22px 50px rgba(0,0,0,.55)}
+.phone img{display:block;width:100%;height:auto;border-radius:23px;background:#f4f4f2}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:44px;align-items:center}
+.hero-phone{position:relative;isolation:isolate;transform:rotate(3deg)}
+.hero-phone::before{content:"";position:absolute;inset:8% -18%;z-index:-1;background:radial-gradient(closest-side,rgba(61,220,132,.2),rgba(61,220,132,0));filter:blur(10px)}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:1.2em 0 0}
+.gallery:focus-visible{outline:3px solid #ffd54a;outline-offset:6px;border-radius:12px}
+.shot{margin:0}
+.shot .phone{padding:5px;border-radius:22px;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.shot .phone img{border-radius:17px}
+.shot figcaption{margin-top:12px;font-size:.87rem;line-height:1.45;color:#b9b9b9}
+.shot figcaption strong{display:block;color:#f2f2f2;font-size:.95rem;margin-bottom:2px}
+@media (max-width:640px){.hero{grid-template-columns:1fr;gap:28px}.hero-phone{width:62%;max-width:250px;margin:0 auto 8px}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:1.2em -16px 0;padding:4px 16px 14px;scrollbar-width:thin}
+.shot{flex:0 0 58%;scroll-snap-align:center}}
