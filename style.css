@@ -55,3 +55,18 @@ a.badge{text-decoration:none;display:inline-flex;align-items:center;gap:9px}a.ba
 .fineprint{color:#909090;font-size:.85rem;line-height:1.55;margin:1.3em 0 0}
 .fineprint a,.cta-alt a{color:#ddd}
 @media (max-width:640px){.signup{padding:22px 16px;border-radius:18px}.signup h2{font-size:1.45rem}.steps{grid-template-columns:1fr;gap:10px}.steps li{display:grid;grid-template-columns:34px 1fr;column-gap:14px;padding:14px}.step-num{grid-row:span 2}.steps h3,.steps p{grid-column:2}.steps h3{margin:.25em 0 .2em}.cta{flex-direction:column;align-items:stretch;text-align:center}.btn{width:100%}}
+
+/* Tester-Seite */
+.back{display:inline-flex;align-items:center;gap:8px;color:#bbb;text-decoration:none;font-size:.95rem;padding:4px 0}.back:hover{color:#fff}
+.tester-hero{margin:14px 0 8px;padding:34px 28px;border-radius:24px;background:radial-gradient(120% 100% at 0% 0%,#242424 0%,#141414 55%,#0f0f0f 100%);border:1px solid #2e2e2e;box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
+.tester-hero .hero-logo{margin:0 0 18px}
+.tester-hero h1{margin:.3em 0 .3em}
+.tester-hero .lead{margin:0 0 1.4em}
+.tester-page h2{margin-top:2.2em}
+.privacy-box{margin-top:2.4em;padding:4px 20px 14px;border:1px solid #2b2b2b;border-radius:16px;background:#121212}
+.privacy-box h2{font-size:1.05rem;margin-top:1em}
+.privacy-box p{color:#bdbdbd;font-size:.93rem}
+.privacy-box a{color:#ddd}
+.cta-end{margin:2.2em 0 1em;justify-content:center}
+.teaser .btn{margin-top:4px}
+@media (max-width:640px){.tester-hero{padding:24px 16px;border-radius:18px}.tester-hero .hero-logo{width:64px;height:64px}.cta-end .btn{width:100%}}
