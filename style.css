@@ -86,4 +86,4 @@ a.badge{text-decoration:none;display:inline-flex;align-items:center;gap:9px}a.ba
 .shot figcaption strong{display:block;color:#f2f2f2;font-size:.95rem;margin-bottom:2px}
 @media (max-width:640px){.hero{grid-template-columns:1fr;gap:28px}.hero-phone{width:62%;max-width:250px;margin:0 auto 8px}
 .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:1.2em -16px 0;padding:4px 16px 14px;scrollbar-width:thin}
-.shot{flex:0 0 58%;scroll-snap-align:center}}
+.shot{flex:0 0 min(58%,220px);scroll-snap-align:center}}
